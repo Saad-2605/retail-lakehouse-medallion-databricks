@@ -1,0 +1,15 @@
+# Source data must never be committed
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+data/
+raw_data/
+
+# Notebook, editor and OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+*.log
